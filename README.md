@@ -1,4 +1,11 @@
-## Hi there 👋
+# About Me
+I'm developer who has no idea where he falls on the junior to senior scale and frequently forgets to push changes to github. I've written in c, c#, javascript, go and rust, with rust being my favorite so far. My current focuses are learning embedded coding, which is still very new to me, and finishing my palette generator.
+
+## Current priorities 👋
+1. learn embedded coding
+2. finish palette
+3. get a job
+4. make a visualizer for maze solving algorithms in godot
 
 <!--
 **shob4/shob4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
